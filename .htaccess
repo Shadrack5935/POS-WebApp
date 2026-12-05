@@ -1,0 +1,8 @@
+# Lets http://localhost/webapp/ open the app directly
+DirectoryIndex index.php login.php
+Options -Indexes
+
+# Keep database scripts and internals from being downloaded
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
